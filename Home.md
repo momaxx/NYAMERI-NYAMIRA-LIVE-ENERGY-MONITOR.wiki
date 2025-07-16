@@ -20,3 +20,169 @@ Grid Stress Level | Minimal | No voltage fluctuations detected
     alert<span class="token punctuation" style="color: rgb(56, 58, 66);">(</span><span class="token string" style="color: rgb(80, 161, 79);">"Cooling system check required"</span><span class="token punctuation" style="color: rgb(56, 58, 66);">)</span></pre></div><hr style="height: 1px; margin: 32px 0px; background-image: ; background-position-x: ; background-position-y: ; background-size: ; background-repeat-x: ; background-repeat-y: ; background-attachment: ; background-origin: ; background-clip: ; background-color: var(--dsr-border-2); border: none; display: block; color: rgb(64, 64, 64); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, Oxygen, &quot;Open Sans&quot;, sans-serif; font-size: 16.002px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><h3 style="font-weight: var(--ds-font-weight-strong); font-size: calc(var(--ds-md-zoom)*16px); line-height: 1.5; margin: calc(var(--ds-md-zoom)*16px)0 calc(var(--ds-md-zoom)*12px)0; color: rgb(64, 64, 64); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, Oxygen, &quot;Open Sans&quot;, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><strong style="font-weight: 600;">Conclusion</strong></h3><p class="ds-markdown-paragraph" style="margin: calc(var(--ds-md-zoom)*12px)0; font-size: 16.002px; line-height: var(--ds-md-line-height); color: rgb(64, 64, 64); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, Oxygen, &quot;Open Sans&quot;, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Nyamira’s grid is<span> </span><strong style="font-weight: 600;">operating optimally</strong><span> </span>with:<br>✅<span> </span><strong style="font-weight: 600;">Low stress</strong><span> </span>(31,550 kWh vs 70,000 kWh capacity)<br>✅<span> </span><strong style="font-weight: 600;">High renewables</strong><span> </span>(46.8% vs national target 40%)<br>✅<span> </span><strong style="font-weight: 600;">Future-ready infrastructure</strong></p><p class="ds-markdown-paragraph" style="margin: calc(var(--ds-md-zoom)*12px)0; font-size: 16.002px; line-height: var(--ds-md-line-height); color: rgb(64, 64, 64); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, Oxygen, &quot;Open Sans&quot;, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><strong style="font-weight: 600;">Recommended Focus Areas</strong>:</p><ol start="1" style="margin: calc(var(--ds-md-zoom)*12px)0; padding-left: calc(var(--ds-md-zoom)*24px); color: rgb(64, 64, 64); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, Oxygen, &quot;Open Sans&quot;, sans-serif; font-size: 16.002px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li><p class="ds-markdown-paragraph" style="margin-top: 0px; margin-right: 0px; margin-bottom: 0px !important; margin-left: 0px; font-size: var(--ds-md-font-size); line-height: var(--ds-md-line-height);">Battery storage pilot project</p></li><li style="margin-top: 4px;"><p class="ds-markdown-paragraph" style="margin-top: 0px; margin-right: 0px; margin-bottom: 0px !important; margin-left: 0px; font-size: var(--ds-md-font-size); line-height: var(--ds-md-line-height);">Smart meter rollout (prioritize commercial users)</p></li><li style="margin-top: 4px;"><p class="ds-markdown-paragraph" style="margin-top: 0px; margin-right: 0px; margin-bottom: 0px !important; margin-left: 0px; font-size: var(--ds-md-font-size); line-height: var(--ds-md-line-height);">Drone-based line inspections</p></li></ol><!--EndFragment-->
 </body>
 </html>
+# Rebuild the live dashboard ZIP (React app using Vite)
+import zipfile
+import os
+
+# Setup project directory
+project_dir = "/mnt/data/nyamira_energy_dashboard"
+os.makedirs(project_dir, exist_ok=True)
+src_dir = os.path.join(project_dir, "src")
+os.makedirs(src_dir, exist_ok=True)
+
+# 1. package.json for Vite + React + Recharts
+package_json = """
+{
+  "name": "nyamira-energy-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "recharts": "^2.7.2"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
+"""
+
+# 2. index.html
+index_html = """
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nyameri Nyamira Energy Monitor</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
+"""
+
+# 3. main.jsx
+main_jsx = """
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import { App } from './App';
+
+ReactDOM.createRoot(document.getElementById('root')).render(<App />);
+"""
+
+# 4. App.jsx - live dashboard UI
+app_jsx = """
+import React from 'react';
+import { PieChart, Pie, Cell, BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip } from 'recharts';
+
+const consumptionData = [
+  { name: 'Current', value: 31700 },
+  { name: 'Warning', value: 50000 },
+  { name: 'Critical', value: 70000 },
+];
+
+const energySourceData = [
+  { name: 'Renewable', value: 48.2 },
+  { name: 'Non-Renewable', value: 51.8 },
+];
+
+const COLORS = ['#4ade80', '#9ca3af'];
+
+export const App = () => {
+  return (
+    <div style={{ backgroundColor: '#f9fafb', fontFamily: 'sans-serif', padding: '40px', minHeight: '100vh' }}>
+      <h1 style={{ fontSize: '36px', marginBottom: '20px', textAlign: 'center' }}>
+        Nyameri Nyamira County Live Energy Monitor
+      </h1>
+      <p style={{ textAlign: 'center', fontSize: '20px', marginBottom: '40px' }}>
+        Last Update: 2025-07-15 06:27:19.512
+      </p>
+
+      <div style={{ display: 'flex', justifyContent: 'space-around', marginBottom: '60px', flexWrap: 'wrap' }}>
+        <BarChart width={400} height={300} data={consumptionData}>
+          <CartesianGrid strokeDasharray="3 3" />
+          <XAxis dataKey="name" />
+          <YAxis />
+          <Tooltip />
+          <Bar dataKey="value">
+            {consumptionData.map((entry, index) => (
+              <Cell
+                key={`bar-${index}`}
+                fill={entry.name === 'Current' ? '#4ade80' : entry.name === 'Warning' ? '#fbbf24' : '#f87171'}
+              />
+            ))}
+          </Bar>
+        </BarChart>
+
+        <PieChart width={300} height={300}>
+          <Pie
+            data={energySourceData}
+            cx="50%"
+            cy="50%"
+            innerRadius={60}
+            outerRadius={100}
+            paddingAngle={5}
+            dataKey="value"
+            label
+          >
+            {energySourceData.map((entry, index) => (
+              <Cell key={`cell-${index}`} fill={COLORS[index % COLORS.length]} />
+            ))}
+          </Pie>
+        </PieChart>
+      </div>
+
+      <div style={{ textAlign: 'center', fontSize: '18px' }}>
+        <p><strong>Status:</strong> 🟢 NORMAL</p>
+        <p><strong>Current Consumption:</strong> 31,700.00 kWh</p>
+        <p><strong>Renewable Energy:</strong> 48.2%</p>
+
+        <div style={{ marginTop: '20px' }}>
+          <p>Renewable Contribution</p>
+          <div style={{ width: '60%', height: '20px', backgroundColor: '#e5e7eb', margin: 'auto', borderRadius: '10px' }}>
+            <div
+              style={{
+                width: '48.2%',
+                height: '100%',
+                backgroundColor: '#4ade80',
+                borderRadius: '10px',
+              }}
+            ></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+"""
+
+# Write files
+with open(os.path.join(project_dir, "package.json"), "w") as f:
+    f.write(package_json.strip())
+
+with open(os.path.join(project_dir, "index.html"), "w") as f:
+    f.write(index_html.strip())
+
+with open(os.path.join(src_dir, "main.jsx"), "w") as f:
+    f.write(main_jsx.strip())
+
+with open(os.path.join(src_dir, "App.jsx"), "w") as f:
+    f.write(app_jsx.strip())
+
+# Create ZIP
+zip_path = "/mnt/data/nyamira_energy_dashboard.zip"
+with zipfile.ZipFile(zip_path, "w") as zipf:
+    for root, dirs, files in os.walk(project_dir):
+        for file in files:
+            full_path = os.path.join(root, file)
+            arcname = os.path.relpath(full_path, project_dir)
+            zipf.write(full_path, arcname)
+
+zip_path
